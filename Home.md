@@ -1,28 +1,28 @@
-Welcome to the CSE371Project wiki!
+# Welcome to the CSE371Project wiki!
 
-What is CSE371Project ?
+## What is CSE371Project ?
 It's a interactive school website which enable the interaction between the student and his teacher.Allowing the student to view the studying material online and have a discussion with his teacher and classmates.
 
 The website was developed by a team of four students.
 The frame work used in building this website was django-python.
 
-What does it consist of?
+## What does it consist of?
 1. Sign-up/Log-in page
 2. Document viewing page:
     "It is the page where you view all the slides of the document"
 3. Slide viewing page:
     "it is the page where you can view a single slide and can comment on it"
 
-How it works?
-The project consists of four models:
- a. Comment  model
+## How does it work?
+### The project consists of four models:
+1. Comment  model
   "This is the place where the comments made by the user is saved in the database"
- b. Document model
+2. Document model
   "This is the place where the uploaded files are saved in the database and the data related to it like
    who uploaded it?(the owner), belongs to what subject?(the subject), When was created?(date of creation)." 
- c. Page model
+3. Page model
    "This is the place where the converted files (from .pdf to .jpg) are saved in the database and it a also contains the 
     likes count"                       
- d. Subject model 
+4. Subject model 
    "This is the place where title and the slug of the document is saved in the database, it makes the categorization of 
     the documents on the site"
