@@ -6,23 +6,23 @@ It's a interactive school website which enable the interaction between the stude
 The website was developed by a team of four students.
 The frame work used in building this website was django-python.
 
-What it consists of?
-1) sign-up/log-in page
-2) Document viewing page:
+What does it consist of?
+1. Sign-up/Log-in page
+2. Document viewing page:
     "It is the page where you view all the slides of the document"
-3) slide viewing page:
+3. Slide viewing page:
     "it is the page where you can view a single slide and can comment on it"
 
 How it works?
 The project consists of four models:
- a)Comment  model
+ a. Comment  model
   "This is the place where the comments made by the user is saved in the database"
- b)Document model
+ b. Document model
   "This is the place where the uploaded files are saved in the database and the data related to it like
    who uploaded it?(the owner), belongs to what subject?(the subject), When was created?(date of creation)." 
- c)Page     model
-   "This is the place where the converted files (from.pdf to.jpg) are saved in the database and it a also contains the 
+ c. Page model
+   "This is the place where the converted files (from .pdf to .jpg) are saved in the database and it a also contains the 
     likes count"                       
- d)Subject  model 
+ d. Subject model 
    "This is the place where title and the slug of the document is saved in the database, it makes the categorization of 
     the documents on the site"
