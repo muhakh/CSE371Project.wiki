@@ -13,7 +13,6 @@ The frame work used in building this website was django-python.
 3. Slide viewing page:
     "it is the page where you can view a single slide and can comment on it"
 
-## How does it work?
 ### The project consists of four models:
 1. Comment  model
   "This is the place where the comments made by the user is saved in the database"
