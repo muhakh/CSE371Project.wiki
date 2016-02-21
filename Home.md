@@ -16,8 +16,9 @@ What it consists of?
 How it works?
 The project consists of four models:
  a)Comment  model
-  "This is the place where the comments made by the user is saved in the darabase"
+  "This is the place where the comments made by the user is saved in the database"
  b)Document model
-  "This is the place where" 
+  "This is the place where the uploaded files are saved in the database and the data related to it like
+   who uploaded it?(the owner), belongs to what subject?(the subject), When was created?(date of creation)." 
  c)Page     model
  d)Subject  model 
