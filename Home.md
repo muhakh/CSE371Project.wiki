@@ -21,4 +21,8 @@ The project consists of four models:
   "This is the place where the uploaded files are saved in the database and the data related to it like
    who uploaded it?(the owner), belongs to what subject?(the subject), When was created?(date of creation)." 
  c)Page     model
+   "This is the place where the converted files (from.pdf to.jpg) are saved in the database and it a also contains the 
+    likes count"                       
  d)Subject  model 
+   "This is the place where title and the slug of the document is saved in the database, it makes the categorization of 
+    the documents on the site"
