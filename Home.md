@@ -7,6 +7,7 @@ The website was developed by a team of four students.
 The frame work used in building this website was django-python.
 
 ## What does it consist of?
+### The project consists of three pages:
 1. Sign-up/Log-in page
 2. Document viewing page:
     "It is the page where you view all the slides of the document"
