@@ -1,7 +1,7 @@
 # Welcome to the CSE371Project wiki!
 
 ## What is CSE371Project ?
-It's a interactive school website which enable the interaction between the student and his teacher.Allowing the student to view the studying material online and have a discussion with his teacher and classmates.
+It's an interactive school website which enables the interaction between the student and his teacher.Allowing the student to view the studying material online and have a discussion with his teacher and classmates.
 
 The website was developed by a team of four students.
 The frame work used in building this website was django-python.
